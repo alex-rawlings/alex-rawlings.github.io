@@ -5,7 +5,7 @@
 locale: "en-GB"
 url: http://yoursite.com
 title: Alex Rawlings
-email: alexander.rawlings@helsinki.fi
+email: rawlings@mpa-garching.mpg.de
 author: Alex Rawlings
 description: > # "Write an awesome description for your new site here. 
   Rawlings Alexander Alex astrophysics Helsinki
@@ -30,7 +30,7 @@ social:
   #  url: https://twitter.com/alextrawlings
   - title: email
     icon: envelope
-    url: mailto:alexander.rawlings@helsinki.fi
+    url: mailto:rawlings@mpa-garching.mpg.de
   - title: linkedin
     icon: linkedin
     url: https://www.linkedin.com/in/alex-rawlings-008478119?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
