@@ -1,0 +1,14 @@
+- name: GitHub
+  url: https://github.com/alex-rawlings
+  class: icon-github
+  title: "Alex Rawlings on GitHub"
+
+- name: LinkedIn
+  url: https://www.linkedin.com/in/alex-rawlings-008478119
+  class: icon-linkedin
+  title: "Alex Rawlings on LinkedIn"
+
+- name: Email
+  url: mailto:rawlings@mpa-garching.mpg.de
+  class: icon-mail
+  title: "Email Alex Rawlings"

@@ -1,0 +1,31 @@
+- title: Home
+  url: "/"
+  side: left
+
+- title: About
+  url: "/about/"
+  side: left
+
+- title: Research
+  url: "/blog/"
+  side: left
+
+- title: Codes
+  url: "/codes/"
+  side: left
+
+- title: Thesis
+  url: "/thesis/"
+  side: left
+
+- title: Conferences
+  url: "/conferences/"
+  side: left
+
+- title: CV
+  url: "/cv/"
+  side: left
+
+- title: Contact
+  url: "/contact/"
+  side: right

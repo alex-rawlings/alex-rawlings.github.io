@@ -1,0 +1,23 @@
+# Local preview only — NOT used by GitHub Pages.
+#
+# The main Gemfile pins Jekyll via the `github-pages` gem to match the
+# deployed environment, but that Jekyll (3.9) is incompatible with very new
+# Ruby versions (4.x). This file uses a modern Jekyll so you can preview the
+# site locally with your Homebrew Ruby.
+#
+# Usage:
+#   BUNDLE_GEMFILE=Gemfile.local bundle install    # one time
+#   BUNDLE_GEMFILE=Gemfile.local bundle exec jekyll serve
+#
+source "https://rubygems.org"
+
+gem "jekyll", "~> 4.3"
+
+group :jekyll_plugins do
+  gem "jekyll-paginate"
+  gem "jekyll-gist"
+end
+
+gem "webrick", "~> 1.8"
+gem "csv"
+gem "base64"

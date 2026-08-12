@@ -1,0 +1,10 @@
+# Author details
+#
+# Referenced from _config.yml (site author) and post/page front matter.
+alexrawlings:
+  name: "Alex Rawlings"
+  siterole: "Post-doctoral astrophysicist"
+  uri: https://alex-rawlings.github.io
+  email: rawlings@mpa-garching.mpg.de
+  linkedin: alex-rawlings-008478119
+  github: alex-rawlings

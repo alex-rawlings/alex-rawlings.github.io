@@ -1,42 +1,166 @@
-# ----------------------- #
-#      Main Configs       #
-# ----------------------- #
+# ----------------------------------------------------------- #
+#   Feeling Responsive — configured for Alex Rawlings
+#   Theme by Phlow › https://github.com/Phlow/feeling-responsive
+# ----------------------------------------------------------- #
 
-locale: "en-GB"
-url: http://yoursite.com
-title: Alex Rawlings
-email: rawlings@mpa-garching.mpg.de
-author: Alex Rawlings
-description: > # "Write an awesome description for your new site here. 
-  Rawlings Alexander Alex astrophysics Helsinki
-copyright: 'Copyright &copy; 2026 Alex Rawlings. All Rights Reserved.'
-credits: 'Credits: Landing Page is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com/">Start Bootstrap</a>.'
-breadcrumbs: true
+# Title of your website
+title: 'Alex Rawlings'
 
-# ----------------------- #
-#    Jekyll & Plugins     #
-# ----------------------- #
+# The slogan describes your website and is used on homepage in <title> and other important places
+slogan: 'computational astrophysicist'
 
-# Build settings
-markdown: kramdown
-permalink: pretty
+# The description is used on homepage and in the footer to quickly describe your website. Use a maximum of 150 characters for SEO-purposes.
+description: 'Alex Rawlings — post-doctoral astrophysicist studying supermassive black hole dynamics.'
 
-# ----------------------- #
-#   3rd Party Settings    #
-# ----------------------- #
+# The credits show up in the includes/_footer.html
+credits: '<p>Built with <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> and the <a href="https://github.com/Phlow/feeling-responsive">Feeling Responsive</a> theme by <a href="http://phlow.de/">Phlow</a>.</p>'
 
-social:
-  #- title: twitter
-  #  url: https://twitter.com/alextrawlings
-  - title: email
-    icon: envelope
-    url: mailto:rawlings@mpa-garching.mpg.de
-  - title: linkedin
-    icon: linkedin
-    url: https://www.linkedin.com/in/alex-rawlings-008478119?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
-  - title: github
-    icon: github
-    url: https://github.com/alex-rawlings
+# Main author of the website
+# See > _data/authors.yml
+author: alexrawlings
 
+# This URL is the main address for absolute links. Don't include a slash at the end.
+url: 'https://alex-rawlings.github.io'
+baseurl: ''
+
+# This is for the editing function in _/includes/improve_content
+# Leave it empty if your site is not on GitHub/GitHub Pages
+improve_content: ''
+
+# This URL points directly to the images directory making
+# things easier to link to images in posts and templates. It needs a slash at the end.
+urlimg: '/images/'
+
+
+# Logo size is 600x80 pixels
+logo: "logo.png"
+
+# Plugins (GitHub Pages compatible)
+# Note: the theme ships its own feed.xml/atom.xml, so jekyll-feed is intentionally omitted.
 plugins:
-  - jekyll-seo-tag
+    - jekyll-paginate
+    - jekyll-gist
+
+
+# Pagination
+paginate: 5                      # Paginates all X entries
+paginate_path: "blog/page:num"   # Pagination path › Important for blog page in /blog/ to work
+
+
+# Collections
+# The `codes` collection powers the /codes/ listing page. Add one Markdown
+# file per code in the _codes/ directory.
+collections:
+  codes:
+    output: true
+    permalink: /codes/:name/
+
+
+# Theme works best with Kramdown (using the table of contents function)
+markdown           : kramdown
+permalink          : /:categories/:title/
+highlight          : rouge
+excerpt_separator  : "<!--more-->"
+include            : ['.htaccess']
+# Exclude these files from your production _site
+exclude:
+    - .sass-cache
+    - Gemfile
+    - Gemfile.lock
+    - LICENSE
+    - README.md
+    - INSTALL.md
+    - vendor
+
+
+# The language setting is used in /includes/header.html for html-settings
+language: 'en'
+
+
+# Used › default.html front-matter and compress.html
+# Options › http://jch.penibelst.de
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+  endings: all
+  profile: false
+  ignore:
+    envs: [development]
+
+
+# ----------------------------------------------------------- #
+#   Default Settings
+# ----------------------------------------------------------- #
+defaults:
+  -
+    scope:
+      path: ''
+      type: 'pages'
+    values:
+      show_meta: false
+      comments: false
+      author: alexrawlings
+  -
+    scope:
+      path: ''
+      type: 'posts'
+    values:
+      show_meta: true
+      comments: false
+      author: alexrawlings
+  -
+    scope:
+      path: ''
+      type: 'codes'
+    values:
+      layout: page
+      show_meta: false
+      comments: false
+      author: alexrawlings
+
+
+# ----------------------------------------------------------- #
+#   Social Media
+#   Open _data/socialmedia.yml to adjust the topbar navigation
+# ----------------------------------------------------------- #
+socialmedia:
+    twitter   :
+    facebook  :
+
+
+# ----------------------------------------------------------- #
+#   Favicons
+# ----------------------------------------------------------- #
+favicon-32x32                        : 'favicon-32x32.png'
+touch-icon-192x192                   : 'touch-icon-192x192.png'
+apple-touch-icon-180x180-precomposed : 'apple-touch-icon-180x180-precomposed.png'
+apple-touch-icon-152x152-precomposed : 'apple-touch-icon-152x152-precomposed.png'
+apple-touch-icon-144x144-precomposed : 'apple-touch-icon-144x144-precomposed.png'
+apple-touch-icon-120x120-precomposed : 'apple-touch-icon-120x120-precomposed.png'
+apple-touch-icon-114x114-precomposed : 'apple-touch-icon-114x114-precomposed.png'
+apple-touch-icon-76x76-precomposed   : 'apple-touch-icon-76x76-precomposed.png'
+apple-touch-icon-72x72-precomposed   : 'apple-touch-icon-72x72-precomposed.png'
+apple-touch-icon-precomposed         : 'apple-touch-icon-precomposed.png'
+msapplication_tileimage              : 'msapplication_tileimage.png'
+msapplication_tilecolor              : '#fabb00'
+
+
+# ----------------------------------------------------------- #
+#   Facebook Open Graph
+# ----------------------------------------------------------- #
+og_locale                            : 'en_GB'
+og_type                              : 'website'
+
+
+# ----------------------------------------------------------- #
+#   Sass
+# ----------------------------------------------------------- #
+sass:
+    sass_dir : _sass
+    style    : :compressed
+
+
+# ----------------------------------------------------------- #
+#   Asciidoctor (disabled — not used, not supported on GitHub Pages)
+# ----------------------------------------------------------- #
+asciidoctor-enabled: false
