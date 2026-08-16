@@ -2,7 +2,7 @@
 layout: page
 title: "About Me"
 subheadline: "Alex Rawlings"
-teaser: "Post-doctoral astrophysicist studying supermassive black hole dynamics at the centres of galaxies."
+teaser: "Post-doctoral astrophysicist studying supermassive black hole dynamics in galaxy mergers."
 permalink: "/about/"
 header:
   image_fullwidth: banner.jpg

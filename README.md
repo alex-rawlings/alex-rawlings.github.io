@@ -27,7 +27,7 @@ Phlow (MIT licensed), hosted on GitHub Pages.
 
 ```
 bundle install
-bundle exec jekyll serve
+BUNDLE_GEMFILE=Gemfile.local bundle exec jekyll serve
 ```
 
 Then open <http://127.0.0.1:4000>.

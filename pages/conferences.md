@@ -2,7 +2,7 @@
 layout: page
 title: "Conferences and Meetings"
 subheadline: "invited and contributed"
-teaser: "Conferences, collaboration visits and meetings I have attended or organised."
+teaser: "Conferences, collaboration visits, and meetings I have attended or organised."
 permalink: "/conferences/"
 header:
   image_fullwidth: banner.jpg

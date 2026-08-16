@@ -8,4 +8,4 @@ header:
   image_fullwidth: banner.jpg
 ---
 
-My full curriculum vitae can be found [here](/assets/rawlings_full.pdf){:target="_blank"} (last updated 01.08.2025).
+My full curriculum vitae can be found [here](/assets/rawlings_short.pdf){:target="_blank"} (last updated 16.08.2026).
