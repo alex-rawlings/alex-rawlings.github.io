@@ -9,6 +9,7 @@ header:
 image:
     title: baggins.png
     thumb: baggins.png
+    width: 350
 ---
 
 BAGGInS (Bayesian Analysis of Galaxy-Galaxy INteractions in Simulations) is a code project to facilitate a Bayesian approach to exploring galaxy merger simulations run with the [Ketju code](https://www.mv.helsinki.fi/home/phjohans/group-website/research/ketju/).

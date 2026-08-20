@@ -8,6 +8,7 @@ header:
 image:
     title: lanfear.png
     thumb: lanfear.png
+    width: 350
 ---
 
 LANFEAR (Light-weight Analytic N-body Field Expansion to Ascertain Resonances) combines C++ routines to represent galactic potentials in an analytic form and integrate particles with an easy-to-use python interface for resonant frequency analysis. 
