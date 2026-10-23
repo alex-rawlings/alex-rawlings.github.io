@@ -12,6 +12,8 @@ image:
 ---
 
 LANFEAR (Light-weight Analytic N-body Field Expansion to Ascertain Resonances) combines C++ routines to represent galactic potentials in an analytic form and integrate particles with an easy-to-use python interface for resonant frequency analysis. 
+Two basis representations are implemented: Hernquist-Ostriker for spherical-ish systems, and Miyamoto-Nagai for disc-ish systems.
+
 The code classifies particles into one of the following orbit families:
 - short axis tubes
 - inner long axis tubes
