@@ -1,7 +1,7 @@
 ---
 title: "ASMODEAN"
-subheadline: "Analytic Scattering Modelling and Orbital Dynamics with External Acceleration and N-body interactions"
-teaser: "Scattering experiment code"
+subheadline:
+teaser: "Analytic Scattering Modelling and Orbital Dynamics with External Acceleration and N-body interactions"
 header:
   image_fullwidth: banner.jpg
 # Optional thumbnail shown in the /codes/ listing (place the file in images/):

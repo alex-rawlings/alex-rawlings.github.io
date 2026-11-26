@@ -1,7 +1,7 @@
 ---
 title: "BAGGInS"
-subheadline: "Bayesian Analysis of Galaxy-Galaxy INteractions in Simulations"
-teaser: "Heavy-lifting analysis for galaxy simulations."
+subheadline:
+teaser: "Bayesian Analysis of Galaxy-Galaxy INteractions in Simulations"
 header:
   image_fullwidth: banner.jpg
 # image.title  -> large image shown at the top of this page (place file in images/)

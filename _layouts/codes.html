@@ -10,12 +10,11 @@ noindex: true
 		{% for code in site.codes %}
 		<div class="row">
 			<div class="small-12 columns b60">
-				{% if code.subheadline %}<p class="subheadline">{{ code.subheadline }}</p>{% endif %}
 				<h2><a href="{{ site.url }}{{ site.baseurl }}{{ code.url }}">{{ code.title }}</a></h2>
 				<p>
 					{% if code.image.thumb %}<a href="{{ site.url }}{{ site.baseurl }}{{ code.url }}" title="{{ code.title | escape_once }}"><img src="{{ site.urlimg }}{{ code.image.thumb }}" class="alignleft" width="150" height="150" alt="{{ code.title | escape_once }}"></a>{% endif %}
 
-					{% if code.teaser %}{{ code.teaser | strip_html | escape }}{% endif %}
+					{% if code.subheadline %}{{ code.subheadline | strip_html | escape }}{% endif %}
 
 					<a href="{{ site.url }}{{ site.baseurl }}{{ code.url }}" title="{{ site.data.language.read }} {{ code.title | escape_once }}"><strong>{{ site.data.language.read_more }}</strong></a>
 				</p>
